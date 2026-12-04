@@ -1,6 +1,6 @@
 # Apptrace Unity3D SDK
 
-Apptrace 是一个移动应用推广追踪平台，帮助开发者追踪 App 安装来源、衡量渠道推广效果，并通过推广链接唤醒应用和传递业务参数。[访问 Apptrace 官网](https://www.apptrace.cn/)
+Apptrace 是一个移动应用推广追踪平台，支持免填写邀请码、安装渠道归因和推广效果统计，也可通过推广链接唤醒 App 并传递业务参数。[访问 Apptrace 官网](https://www.apptrace.cn/)
 
 ## 导入插件
 
