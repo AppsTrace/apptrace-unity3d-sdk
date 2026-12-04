@@ -12,6 +12,7 @@
 
 1. 在 Player Settings 中设置 Apptrace 平台登记的 Bundle Identifier。选择 iOS 和 ApptraceExample 场景，导出 Xcode 工程。
 2. 在导出的应用 Info.plist 中新增字符串键 cn.apptrace.appKey，值填入 Apptrace 分配给 iOS 应用的 AppKey。配置本机签名。测试 Universal Link 时，在 Signing & Capabilities 配置 Associated Domains。
-3. 从 Xcode 安装到设备。打开应用后点击 Get install parameters，使用 Apptrace 测试链接验证唤醒。
+3. 构建后可在应用包内检查 ApptracePrivacy.bundle/PrivacyInfo.xcprivacy。导出脚本会添加该资源包，宿主应用可继续维护自己的隐私清单。
+4. 从 Xcode 安装到设备。打开应用后点击 Get install parameters，使用 Apptrace 测试链接验证唤醒。
 
 真实 AppKey、Scheme、签名和设备构建产物仅用于本机测试。提交示例改动前请恢复占位值。
